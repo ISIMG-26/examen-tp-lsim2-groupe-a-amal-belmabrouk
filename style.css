@@ -1,0 +1,34 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+.hero-section{
+    background: linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)),
+    url('../images/hero.jpg');
+    background-size: cover;
+    color:white;
+    padding:120px 0;
+}
+
+.btn-gold{
+    background:#d4af37;
+    color:white;
+    padding:12px 25px;
+}
+
+.category-card img{
+    height:300px;
+    object-fit:cover;
+}
+
+.category-card{
+    transition:0.3s;
+}
+
+.category-card:hover{
+    transform:translateY(-8px);
+}
+
+.promo-section{
+    background:#f8f8f8;
+}
